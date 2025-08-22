@@ -1,0 +1,11 @@
+[
+    { "direccion": "Av. Pajaritos 789", "paquetes": 4 },
+    { "direccion": "Av. El Rosal 4500", "paquetes": 2 },
+    { "direccion": "Av. Pajaritos 789", "paquetes": 3 },
+    { "direccion": "Pje. Los Tordos 456", "paquetes": 5 },
+    { "direccion": "Av. El Rosal 4500", "paquetes": 1 },
+    { "direccion": "Av. El Rosal 4500", "paquetes": 2 },
+    { "direccion": "Av. Pajaritos 789", "paquetes": 4 },
+    { "direccion": "Pje. Los Tordos 456", "paquetes": 2 },
+    { "direccion": "Av. El Rosal 4500", "paquetes": 2 }
+]
